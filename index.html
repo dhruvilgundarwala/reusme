@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhruvil Gundarwala — Full Stack Developer Resume</title>
+  <meta name="description" content="Resume of Dhruvil Gundarwala, MERN Stack Developer, TY BCA Student, Surat." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #eef0fb, #f5f3ff, #edf2ff);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 24px 16px;
+      color: #1a1a2e;
+    }
+
+    /* ── A4 PAGE ── */
+    .page {
+      width: 210mm;
+      height: 297mm;
+      max-height: 297mm;
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 32px rgba(79,70,229,0.13), 0 16px 48px rgba(79,70,229,0.07);
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ── HEADER ── */
+    .header {
+      background: linear-gradient(120deg, #4f46e5 0%, #6d28d9 60%, #312e81 100%);
+      padding: 18px 28px 14px;
+      position: relative;
+      overflow: hidden;
+    }
+    .header::after {
+      content: '';
+      position: absolute;
+      right: -60px; top: -60px;
+      width: 220px; height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 70%);
+    }
+
+    .h-top {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      position: relative; z-index: 1;
+    }
+    .avatar {
+      width: 62px; height: 62px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.18);
+      border: 2.5px solid rgba(255,255,255,0.55);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px; font-weight: 800; color: #fff;
+      flex-shrink: 0;
+      letter-spacing: -1px;
+    }
+    .h-name {
+      font-size: 22px; font-weight: 800; color: #fff; letter-spacing: -0.3px; line-height: 1.1;
+    }
+    .h-name span {
+      background: linear-gradient(90deg, #c4b5fd, #e9d5ff);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+    .h-role { font-size: 11px; font-weight: 500; color: rgba(255,255,255,0.78); margin-top: 3px; letter-spacing: 0.3px; }
+
+    .h-contact {
+      display: flex; flex-wrap: wrap; gap: 10px 20px; margin-top: 10px;
+      position: relative; z-index: 1;
+    }
+    .h-c {
+      display: flex; align-items: center; gap: 5px;
+      font-size: 10.5px; color: rgba(255,255,255,0.82);
+    }
+    .h-c svg { width: 11px; height: 11px; flex-shrink: 0; }
+    .h-c a { color: #c4b5fd; text-decoration: none; }
+
+    .h-badges {
+      display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap;
+      position: relative; z-index: 1;
+    }
+    .hb {
+      padding: 2px 9px; border-radius: 20px; font-size: 10px; font-weight: 600;
+      border: 1px solid rgba(255,255,255,0.35); color: rgba(255,255,255,0.88);
+      background: rgba(255,255,255,0.1); letter-spacing: 0.2px;
+    }
+    .hb.green { border-color: rgba(52,211,153,0.55); color: #6ee7b7; background: rgba(52,211,153,0.12); }
+
+    /* ── BODY GRID ── */
+    .body {
+      display: grid;
+      grid-template-columns: 1fr 164px;
+      flex: 1;
+      overflow: hidden;
+    }
+
+    .main { padding: 10px 16px 10px 18px; border-right: 1px solid #ece9ff; overflow: hidden; }
+    .side { padding: 10px 12px; background: #fafbff; overflow: hidden; }
+
+    /* ── SECTION ── */
+    .sec { margin-bottom: 9px; }
+    .sec:last-child { margin-bottom: 0; }
+    .sec-title {
+      font-size: 8.5px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+      color: #4f46e5; margin-bottom: 7px;
+      display: flex; align-items: center; gap: 7px;
+    }
+    .sec-title::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, #d4d0f9, transparent); }
+
+    /* ── OBJECTIVE ── */
+    .obj {
+      background: linear-gradient(135deg, #f5f3ff, #eef2ff);
+      border: 1px solid #d4d0f9; border-radius: 7px;
+      padding: 8px 11px; font-size: 10px; color: #4a4a72; line-height: 1.65;
+    }
+    .obj strong { color: #4f46e5; }
+
+    /* ── EXPERIENCE ── */
+    .exp-header {
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 8px;
+      margin-bottom: 4px;
+    }
+    .exp-title { font-size: 11.5px; font-weight: 700; color: #1a1a2e; }
+    .exp-sub { font-size: 10px; color: #6047ea; font-weight: 500; margin-top: 1px; }
+    .exp-date { font-size: 9.5px; color: #9090c0; font-family: 'JetBrains Mono', monospace; white-space: nowrap; }
+
+    .bullets { list-style: none; margin-top: 4px; }
+    .bullets li {
+      font-size: 10px; color: #4a4a72; line-height: 1.6;
+      padding-left: 12px; position: relative; margin-bottom: 2px;
+    }
+    .bullets li::before { content: '▸'; position: absolute; left: 0; color: #4f46e5; font-size: 8px; top: 2px; }
+
+    .tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+    .tag {
+      padding: 2px 7px; border-radius: 5px; font-size: 9px; font-weight: 500;
+      border: 1px solid #d4d0f9; background: #f3f2ff; color: #5a5a8a;
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* ── PROJECT CARDS ── */
+    .proj-grid { display: flex; flex-direction: column; gap: 7px; }
+    .proj {
+      border: 1px solid #ece9ff; border-radius: 7px;
+      padding: 8px 10px 8px 13px;
+      position: relative; background: #fafafa;
+    }
+    .proj::before {
+      content: ''; position: absolute; left: 0; top: 0; bottom: 0;
+      width: 3px; border-radius: 3px 0 0 3px;
+      background: linear-gradient(180deg, #4f46e5, #7c3aed);
+    }
+    .proj-title { font-size: 10.5px; font-weight: 700; color: #1a1a2e; }
+    .proj-sub { font-size: 9.5px; color: #6047ea; font-weight: 500; margin-top: 1px; margin-bottom: 3px; }
+    .proj-desc { font-size: 9.5px; color: #5a5a8a; line-height: 1.55; }
+
+    /* ── EDUCATION ── */
+    .edu-row { display: flex; align-items: center; gap: 9px; margin-bottom: 7px; }
+    .edu-row:last-child { margin-bottom: 0; }
+    .edu-icon {
+      width: 28px; height: 28px; border-radius: 7px; flex-shrink: 0;
+      background: linear-gradient(135deg, rgba(79,70,229,0.1), rgba(109,40,217,0.06));
+      border: 1px solid #d4d0f9;
+      display: flex; align-items: center; justify-content: center; font-size: 13px;
+    }
+    .edu-deg { font-size: 10.5px; font-weight: 700; color: #1a1a2e; line-height: 1.2; }
+    .edu-sch { font-size: 9.5px; color: #6060a0; margin-top: 2px; }
+    .edu-score {
+      display: inline-block; margin-top: 3px;
+      padding: 1px 6px; border-radius: 4px; font-size: 9px; font-weight: 600;
+      font-family: 'JetBrains Mono', monospace;
+      background: rgba(79,70,229,0.08); border: 1px solid rgba(79,70,229,0.22); color: #4f46e5;
+    }
+
+    /* ── SIDEBAR: SKILLS ── */
+    .sg { margin-bottom: 11px; }
+    .sg:last-child { margin-bottom: 0; }
+    .sg-label {
+      font-size: 8px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+      color: #9090c0; margin-bottom: 5px;
+    }
+    .sk-tags { display: flex; flex-wrap: wrap; gap: 3px; }
+    .sk {
+      padding: 2px 7px; border-radius: 5px; font-size: 9px; font-weight: 500;
+      border: 1px solid #d4d0f9; background: #f3f2ff; color: #5a5a8a;
+    }
+    .sk.p { border-color: rgba(79,70,229,0.4); background: rgba(79,70,229,0.07); color: #4f46e5; font-weight: 600; }
+
+    /* ── SIDEBAR: PROFICIENCY ── */
+    .pr-item { margin-bottom: 7px; }
+    .pr-item:last-child { margin-bottom: 0; }
+    .pr-label { font-size: 9px; color: #4a4a72; display: flex; justify-content: space-between; margin-bottom: 3px; }
+    .pr-label span:last-child { color: #4f46e5; font-family: 'JetBrains Mono', monospace; font-size: 8.5px; }
+    .pr-bar { height: 3px; background: #ede9fe; border-radius: 3px; overflow: hidden; }
+    .pr-fill { height: 100%; border-radius: 3px; background: linear-gradient(90deg, #4f46e5, #7c3aed); }
+
+    /* ── SIDEBAR: LANGUAGES ── */
+    .lang-item { display: flex; align-items: center; gap: 7px; margin-bottom: 6px; font-size: 9.5px; color: #4a4a72; }
+    .lang-name { min-width: 52px; font-weight: 500; }
+    .lang-dots { display: flex; gap: 3px; }
+    .ld { width: 7px; height: 7px; border-radius: 50%; background: #e8e4ff; border: 1px solid #c4b8f8; }
+    .ld.f { background: linear-gradient(135deg, #4f46e5, #7c3aed); border-color: transparent; }
+
+    /* ── SIDEBAR: SOFT SKILLS ── */
+    .soft-list { list-style: none; }
+    .soft-list li {
+      font-size: 9.5px; color: #5a5a8a; padding: 3px 0;
+      border-bottom: 1px solid #f0eeff; display: flex; align-items: center; gap: 5px;
+    }
+    .soft-list li:last-child { border-bottom: none; }
+    .soft-list li::before { content: '✦'; color: #4f46e5; font-size: 7px; }
+
+    /* ── SIDEBAR: INFO ── */
+    .info-list { list-style: none; }
+    .info-list li { font-size: 9.5px; color: #5a5a8a; padding: 3px 0; border-bottom: 1px solid #f0eeff; display: flex; gap: 6px; }
+    .info-list li:last-child { border-bottom: none; }
+    .info-lbl { font-size: 8px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; color: #9090c0; min-width: 42px; margin-top: 1px; }
+
+    /* ── FOOTER ── */
+    .footer {
+      padding: 7px 22px; background: #f5f4ff; border-top: 1px solid #e2e0f8;
+      display: flex; align-items: center; justify-content: space-between;
+      font-size: 8.5px; color: #8888b0; font-family: 'JetBrains Mono', monospace;
+    }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .page { box-shadow: none; border-radius: 0; width: 100%; min-height: 297mm; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="h-top">
+      <div class="avatar">DG</div>
+      <div>
+        <h1 class="h-name">Dhruvil <span>Gundarwala</span></h1>
+        <p class="h-role">Full Stack Developer &nbsp;·&nbsp; MERN Stack &nbsp;·&nbsp; Angular &nbsp;·&nbsp; TY BCA Student — SDJ International College, Surat</p>
+      </div>
+    </div>
+    <div class="h-contact">
+      <span class="h-c">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.13 1.2 2 2 0 012.11 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        +91 9537071799
+      </span>
+      <span class="h-c">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <a href="mailto:dhruvilgundarwala56@gmail.com">dhruvilgundarwala56@gmail.com</a>
+      </span>
+      <span class="h-c">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 010 20M12 2a14.5 14.5 0 000 20M2 12h20"/></svg>
+        github.com/dhruvilgundarwala
+      </span>
+      <span class="h-c">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        linkedin.com/in/dhruvilgundarwala
+      </span>
+      <span class="h-c">📍 Surat, Gujarat — 395007</span>
+    </div>
+    <div class="h-badges">
+      <span class="hb">MERN Stack</span>
+      <span class="hb">React.js</span>
+      <span class="hb">Node.js</span>
+      <span class="hb">Angular</span>
+      <span class="hb green">Seeking Part-Time Job</span>
+    </div>
+  </header>
+
+  <!-- BODY -->
+  <div class="body">
+
+    <!-- MAIN -->
+    <main class="main">
+
+      <!-- OBJECTIVE -->
+      <section class="sec">
+        <h2 class="sec-title">Objective</h2>
+        <div class="obj">
+          <strong>TY BCA student</strong> and <strong>MERN Stack Developer</strong> at <strong>Generation Next</strong>. Experienced in building scalable web apps using <strong>Angular, React, and Node.js</strong>. Seeking a <strong>Part-Time role</strong> to apply advanced full-stack skills.
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="sec">
+        <h2 class="sec-title">Experience</h2>
+        <div class="exp-header">
+          <div>
+            <div class="exp-title">MERN Stack Developer</div>
+            <div class="exp-sub">Generation Next · Vesu, Surat</div>
+          </div>
+          <div class="exp-date">2026 – Present</div>
+        </div>
+        <ul class="bullets">
+          <li>Developing and maintaining full-stack applications using the <strong>MERN</strong> and <strong>Angular</strong> ecosystem.</li>
+          <li>Designing and implementing <strong>RESTful APIs</strong> with Node.js and Express, integrated with MongoDB/Firebase.</li>
+          <li>Collaborating with team members to deliver high-quality, responsive user interfaces at <strong>Generation Next</strong>.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">MERN Stack</span><span class="tag">Angular</span><span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">MongoDB</span><span class="tag">Git</span>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="sec">
+        <h2 class="sec-title">Projects</h2>
+        <div class="proj-grid">
+
+          <div class="proj">
+            <div class="proj-title">🏷️ EscrowX — Live Auction Platform</div>
+            <div class="proj-sub">MongoDB · Express.js · React.js · Node.js · Socket.io</div>
+            <div class="proj-desc">Real-time auction platform with live bidding via WebSockets, anti-snipe logic, JWT auth, Razorpay payments, admin dashboard, and Vercel deployment.</div>
+            <div class="tags"><span class="tag">MERN</span><span class="tag">Socket.io</span><span class="tag">Razorpay</span><span class="tag">Vercel</span><span class="tag">Admin Panel</span></div>
+          </div>
+
+          <div class="proj">
+            <div class="proj-title">🛒 E-Commerce Platform</div>
+            <div class="proj-sub">Angular · Firebase · Firestore · RxJS</div>
+            <div class="proj-desc">Full-featured online store built with Angular and Firebase. Uses Firestore as the real-time database, Firebase Auth for user management, and Razorpay for payments.</div>
+            <div class="tags"><span class="tag">Angular</span><span class="tag">Firestore</span><span class="tag">Firebase Auth</span><span class="tag">RxJS</span><span class="tag">Razorpay</span></div>
+          </div>
+
+          <div class="proj">
+            <div class="proj-title">🌐 Developer Portfolio</div>
+            <div class="proj-sub">React.js · Tailwind CSS · Framer Motion</div>
+            <div class="proj-desc">Responsive portfolio with animated hero, lazy-loaded projects, Lighthouse 96+. Deployed via GitHub Pages with CI/CD.</div>
+            <div class="tags"><span class="tag">React.js</span><span class="tag">Tailwind CSS</span><span class="tag">GitHub Pages</span></div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="sec">
+        <h2 class="sec-title">Education</h2>
+
+        <div class="edu-row">
+          <div class="edu-icon">🎓</div>
+          <div>
+            <div class="edu-deg">BCA — 6th Semester</div>
+            <div class="edu-sch">SDJ International College, Surat &nbsp;·&nbsp; 2023–2026</div>
+            <span class="edu-score">CGPA: 7.45</span>
+          </div>
+        </div>
+        <div class="edu-row">
+          <div class="edu-icon">📘</div>
+          <div>
+            <div class="edu-deg">HSC — Science Stream</div>
+            <div class="edu-sch">KSKP High School, Surat &nbsp;·&nbsp; 2023</div>
+            <span class="edu-score">81%</span>
+          </div>
+        </div>
+        <div class="edu-row">
+          <div class="edu-icon">📗</div>
+          <div>
+            <div class="edu-deg">SSC</div>
+            <div class="edu-sch">St. Xavier's High School, Surat &nbsp;·&nbsp; 2021</div>
+            <span class="edu-score">77%</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- DECLARATION -->
+      <section class="sec" style="margin-top: 10px; padding-top: 10px; border-top: 1px dashed #d4d0f9;">
+        <p style="font-size:9px;color:#8888b0;line-height:1.6;">I declare the above information is true to the best of my knowledge.</p>
+        <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-top: 5px;">
+          <div>
+            <p style="font-size:9.5px;font-weight:700;color:#4f46e5;">Dhruvil M. Gundarwala</p>
+            <p style="font-size:8.5px;color:#9090c0;">Surat · April 2026</p>
+          </div>
+          <div style="font-size: 8px; color: #9090c0; font-family: 'JetBrains Mono', monospace;">Verified Signature</div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside class="side">
+
+      <!-- PERSONAL -->
+      <section class="sec">
+        <h2 class="sec-title">Personal</h2>
+        <ul class="info-list">
+          <li><span class="info-lbl">DOB</span> 17 Aug 2005</li>
+          <li><span class="info-lbl">Gender</span> Male</li>
+          <li><span class="info-lbl">Nation</span> Indian</li>
+          <li><span class="info-lbl">Status</span> Unmarried</li>
+        </ul>
+      </section>
+
+      <!-- TECH SKILLS -->
+      <section class="sec">
+        <h2 class="sec-title">Tech Skills</h2>
+
+        <div class="sg">
+          <div class="sg-label">MERN Stack</div>
+          <div class="sk-tags">
+            <span class="sk p">MongoDB</span><span class="sk p">Express.js</span>
+            <span class="sk p">React.js</span><span class="sk p">Node.js</span>
+          </div>
+        </div>
+        <div class="sg">
+          <div class="sg-label">Frontend</div>
+          <div class="sk-tags">
+            <span class="sk">HTML5</span><span class="sk">CSS3</span><span class="sk">JS ES6+</span>
+            <span class="sk">Angular</span><span class="sk">Tailwind</span><span class="sk">Bootstrap</span>
+          </div>
+        </div>
+        <div class="sg">
+          <div class="sg-label">Backend &amp; DB</div>
+          <div class="sk-tags">
+            <span class="sk">REST API</span><span class="sk">Firebase</span><span class="sk">Firestore</span><span class="sk">JWT</span>
+          </div>
+        </div>
+        <div class="sg">
+          <div class="sg-label">Languages</div>
+          <div class="sk-tags">
+            <span class="sk">JavaScript</span><span class="sk">Java</span><span class="sk">Python</span><span class="sk">C++</span>
+          </div>
+        </div>
+        <div class="sg">
+          <div class="sg-label">Tools</div>
+          <div class="sk-tags">
+            <span class="sk">Git</span><span class="sk">GitHub</span><span class="sk">VS Code</span><span class="sk">Postman</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROFICIENCY -->
+      <section class="sec">
+        <h2 class="sec-title">Proficiency</h2>
+        <div class="pr-item"><div class="pr-label"><span>React.js</span><span>85%</span></div><div class="pr-bar"><div class="pr-fill" style="width:85%"></div></div></div>
+        <div class="pr-item"><div class="pr-label"><span>Node / Express</span><span>80%</span></div><div class="pr-bar"><div class="pr-fill" style="width:80%"></div></div></div>
+        <div class="pr-item"><div class="pr-label"><span>MongoDB</span><span>78%</span></div><div class="pr-bar"><div class="pr-fill" style="width:78%"></div></div></div>
+        <div class="pr-item"><div class="pr-label"><span>JavaScript</span><span>82%</span></div><div class="pr-bar"><div class="pr-fill" style="width:82%"></div></div></div>
+        <div class="pr-item"><div class="pr-label"><span>Angular</span><span>65%</span></div><div class="pr-bar"><div class="pr-fill" style="width:65%"></div></div></div>
+      </section>
+
+      <!-- SOFT SKILLS -->
+      <section class="sec">
+        <h2 class="sec-title">Soft Skills</h2>
+        <ul class="soft-list">
+          <li>Analytical Thinking</li>
+          <li>Problem Solving</li>
+          <li>Team Collaboration</li>
+          <li>Fast Learner</li>
+          <li>Time Management</li>
+        </ul>
+      </section>
+
+      <!-- LANGUAGES -->
+      <section class="sec">
+        <h2 class="sec-title">Languages</h2>
+        <div class="lang-item">
+          <span class="lang-name">Gujarati</span>
+          <div class="lang-dots"><span class="ld f"></span><span class="ld f"></span><span class="ld f"></span><span class="ld f"></span><span class="ld f"></span></div>
+        </div>
+        <div class="lang-item">
+          <span class="lang-name">Hindi</span>
+          <div class="lang-dots"><span class="ld f"></span><span class="ld f"></span><span class="ld f"></span><span class="ld f"></span><span class="ld"></span></div>
+        </div>
+        <div class="lang-item">
+          <span class="lang-name">English</span>
+          <div class="lang-dots"><span class="ld f"></span><span class="ld f"></span><span class="ld f"></span><span class="ld f"></span><span class="ld"></span></div>
+        </div>
+      </section>
+
+
+
+    </aside>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <span>Dhruvil Manish Gundarwala · TY BCA · Full Stack Developer</span>
+    <span style="color:#4f46e5;">React · Node · MongoDB · Angular · Socket.io · Git</span>
+  </footer>
+
+</div>
+</body>
+</html>

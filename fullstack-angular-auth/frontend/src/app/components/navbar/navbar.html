@@ -1,0 +1,9 @@
+<nav class="navbar">
+  <div class="logo">AngularAuth</div>
+  <ul class="nav-links">
+    <li *ngIf="!authService.isLoggedIn()"><a routerLink="/login">Login</a></li>
+    <li *ngIf="!authService.isLoggedIn()"><a routerLink="/register">Register</a></li>
+    <li *ngIf="authService.isLoggedIn()"><a routerLink="/dashboard">Dashboard</a></li>
+    <li *ngIf="authService.isLoggedIn()"><a (click)="onLogout()" href="javascript:void(0)">Logout</a></li>
+  </ul>
+</nav>
